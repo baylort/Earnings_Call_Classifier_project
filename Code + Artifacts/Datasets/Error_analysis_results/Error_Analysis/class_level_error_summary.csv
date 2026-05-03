@@ -1,0 +1,4 @@
+true_label,total_examples,correct,incorrect,error_rate
+Direct,563,493,70,0.12433392539964476
+Partially Evasive,410,374,36,0.08780487804878048
+Fully Evasive,27,22,5,0.18518518518518517

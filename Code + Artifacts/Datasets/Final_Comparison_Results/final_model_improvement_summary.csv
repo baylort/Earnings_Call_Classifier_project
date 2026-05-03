@@ -1,0 +1,2 @@
+accuracy_improvement,macro_f1_improvement,mcc_improvement,runtime_speedup_vs_genai_per_1000,cost_savings_per_10000
+0.11199999999999999,0.18499999999999994,0.235,1247.059,3.06521

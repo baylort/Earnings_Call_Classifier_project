@@ -1,0 +1,12 @@
+
+FINAL DEPLOYMENT RECOMMENDATION
+
+We recommend deploying the fine-tuned RoBERTa specialist model rather than relying on zero-shot GenAI labeling as the production classifier.
+
+The main reason is performance. The RoBERTa model achieved stronger results on the human-labeled holdout set across all major evaluation metrics, including accuracy, macro F1, and MCC. Macro F1 is especially important because the dataset is imbalanced, with Fully Evasive responses appearing much less often than Direct or Partially Evasive responses.
+
+The second reason is scalability. A firm using this classifier would likely want to score earnings call responses repeatedly across companies, quarters, sectors, and executives. Once trained, the RoBERTa model can score texts quickly without sending every example to an external API. This makes it faster, cheaper, and easier to reproduce.
+
+The third reason is control. A task-specific model trained on our codebook is better aligned with the exact construct we are measuring: whether an executive directly answers an analyst's question. General-purpose LLMs sometimes rely on surface-level signals like tone, text length, or confident wording. The specialist model is better suited for consistent, structured scoring over time.
+
+In practice, a firm could use the RoBERTa model as the main scoring engine and reserve human review for low-confidence or low-margin predictions. This would combine the speed of automation with quality control for the hardest borderline cases.

@@ -1,0 +1,6 @@
+Question,Answer
+Which is better on holdout and by how much?,"The fine-tuned RoBERTa model is better. It improves accuracy by about 11.2 percentage points, macro F1 by about 18.5 points, and MCC by about 23.5 points compared with Gemini 3 Flash."
+"Which is cheaper per 10,000 texts?","RoBERTa is cheaper after training because it has no recurring API labeling cost. Gemini 3 Flash costs about $3.07 per 10,000 texts."
+Which is faster?,"RoBERTa is faster at scale. It scores about 1,000 texts in roughly 5 seconds, while Gemini 3 Flash averages about 3.74 seconds per individual text."
+Which is more consistent and reproducible?,"RoBERTa is more reproducible because the same saved model can be rerun locally or in Colab. GenAI API outputs can vary due to model updates, latency, and provider-side changes."
+What should a firm deploy?,"A firm should deploy the fine-tuned RoBERTa specialist model, with human review for low-confidence cases."

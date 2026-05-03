@@ -1,0 +1,6 @@
+true_label,predicted_label,count,percent_of_errors
+Direct,Partially Evasive,64,0.5765765765765766
+Partially Evasive,Direct,30,0.2702702702702703
+Direct,Fully Evasive,6,0.05405405405405406
+Partially Evasive,Fully Evasive,6,0.05405405405405406
+Fully Evasive,Partially Evasive,5,0.04504504504504504
